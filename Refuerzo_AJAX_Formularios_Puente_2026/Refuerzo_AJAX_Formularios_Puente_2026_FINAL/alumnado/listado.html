@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Incidencias pendientes</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="listado.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Incidencias pendientes</h1>
+    </header>
+    <nav><a href="clases.html">Clases</a><a href="incidencia.html">Nueva incidencia</a><a
+            href="listado.html">Listado</a></nav>
+    <main>
+        <section>
+            <h2>Filtros</h2>
+            <div class="botones-filtro"><button type="button" data-filtro="Todas">Todas las pendientes</button><button
+                    type="button" data-filtro="Abierta">Abiertas</button><button type="button"
+                    data-filtro="En Proceso">En proceso</button></div><button type="button" id="btn-recargar">Recargar
+                del servidor</button>
+        </section>
+        <section>
+            <h2>Resumen</h2>
+            <p>Abiertas: <strong id="total-abiertas">0</strong> | En proceso: <strong id="total-proceso">0</strong> |
+                Pendientes: <strong id="total-pendientes">0</strong></p>
+            <h3>Incidencias por aula</h3>
+            <ul id="resumen-aulas"></ul>
+        </section>
+        <p id="mensaje-listado" role="status"></p>
+        <section>
+            <h2>Listado</h2>
+            <div class="tabla-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Fecha</th>
+                            <th>Aula</th>
+                            <th>Reportante</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-incidencias"></tbody>
+                </table>
+            </div>
+        </section>
+        <section id="seleccion-informe">
+            <h2>Selección de incidencias para informe</h2>
+            <p>Añade incidencias desde el listado. Si añades una incidencia varias veces, agrúpala e incrementa su
+                cantidad.</p>
+            <div class="tabla-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Incidencia</th>
+                            <th>Aula</th>
+                            <th>Veces seleccionada</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-seleccion"></tbody>
+                </table>
+            </div>
+            <p>Total de selecciones: <strong id="total-selecciones">0</strong></p>
+            <button type="button" id="btn-vaciar-seleccion">Vaciar selección</button>
+        </section>
+    </main>
+</body>
+
+</html>

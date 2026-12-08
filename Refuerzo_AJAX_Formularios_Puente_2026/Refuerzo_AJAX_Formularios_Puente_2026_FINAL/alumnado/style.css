@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 18px;
+    color: #202735;
+    background: #f5f7fb;
+}
+
+header,
+main,
+nav {
+    margin-bottom: 20px;
+}
+
+main,
+section {
+    background: white;
+    padding: 20px;
+    border: 1px solid #dce2eb;
+    border-radius: 8px;
+}
+
+section+section {
+    margin-top: 20px;
+}
+
+nav a {
+    margin-right: 16px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 18px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.ancho-completo {
+    grid-column: 1 / -1;
+}
+
+input,
+select,
+textarea,
+button {
+    font: inherit;
+    padding: 8px;
+}
+
+button {
+    cursor: pointer;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    padding: 9px;
+    border: 1px solid #cbd5e1;
+    text-align: left;
+}
+
+th {
+    background: #edf2f7;
+}
+
+#mensaje,
+#mensaje-listado,
+#mensaje-clases {
+    min-height: 1.4em;
+}
+
+.error {
+    color: #a11919;
+}
+
+.exito {
+    color: #126a3a;
+}
+
+@media (max-width: 650px) {
+    form {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Ampliación: validación visual y filtros */
+input.valido,
+select.valido,
+textarea.valido {
+    border: 2px solid #22863a;
+}
+
+input.invalido,
+select.invalido,
+textarea.invalido {
+    border: 2px solid #c62828;
+}
+
+.error-campo {
+    display: block;
+    min-height: 1.1em;
+    color: #b42318;
+    font-size: .85rem;
+}
+
+.botones-filtro {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-bottom: 1rem;
+}
+
+.botones-filtro button.activo {
+    background: #204e76;
+    color: white;
+}
+
+.tabla-scroll {
+    overflow-x: auto;
+}
+
+section {
+    margin-bottom: 1.5rem;
+}
+
+
+/* Selección local para informe */
+#seleccion-informe {
+    margin-top: 1.5rem;
+}
+
+#seleccion-informe button {
+    margin: 0.15rem;
+}
+
+#total-selecciones {
+    font-weight: bold;
+}

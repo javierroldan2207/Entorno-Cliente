@@ -1,0 +1,238 @@
+{
+  "incidencias": [
+    {
+      "id": 1,
+      "fecha_incidente": "2026-11-18",
+      "id_reportante": 1,
+      "telefono_contacto": "123456789",
+      "hora_incidente": "2",
+      "id_aula": 3,
+      "descripcion": "Ocurrió un incidente grave durante la clase.",
+      "estado": "Abierta"
+    },
+    {
+      "id": 2,
+      "fecha_incidente": "2026-11-25",
+      "id_reportante": 2,
+      "telefono_contacto": "987654321",
+      "hora_incidente": "R",
+      "id_aula": 1,
+      "descripcion": "Se reportó un problema de seguridad en el laboratorio.",
+      "estado": "En Proceso"
+    },
+    {
+      "id": 3,
+      "fecha_incidente": "2026-11-30",
+      "id_reportante": 4,
+      "telefono_contacto": "612345678",
+      "hora_incidente": "4",
+      "id_aula": 4,
+      "descripcion": "El proyector del aula no muestra correctamente la imagen del ordenador.",
+      "estado": "Resuelta"
+    },
+    {
+      "id": 4,
+      "fecha_incidente": "2026-12-01",
+      "id_reportante": 5,
+      "telefono_contacto": "698765432",
+      "hora_incidente": "R",
+      "id_aula": 2,
+      "descripcion": "Se ha detectado una avería en el sistema de sonido del aula magna.",
+      "estado": "Abierta"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "email": "usuario1@example.com",
+      "nombre": "Juan Pérez"
+    },
+    {
+      "id": 2,
+      "email": "usuario2@example.com",
+      "nombre": "María García"
+    },
+    {
+      "id": 3,
+      "email": "usuario3@example.com",
+      "nombre": "Luis González"
+    },
+    {
+      "id": 4,
+      "email": "usuario4@example.com",
+      "nombre": "Ana Martínez"
+    },
+    {
+      "id": 5,
+      "email": "usuario5@example.com",
+      "nombre": "Pedro López"
+    },
+    {
+      "id": 6,
+      "email": "usuario6@example.com",
+      "nombre": "Laura Rodríguez"
+    },
+    {
+      "id": 7,
+      "email": "usuario7@example.com",
+      "nombre": "Diego Sánchez"
+    },
+    {
+      "id": 8,
+      "email": "usuario8@example.com",
+      "nombre": "Sofía Pérez"
+    },
+    {
+      "id": 9,
+      "email": "usuario9@example.com",
+      "nombre": "Carlos García"
+    },
+    {
+      "id": 10,
+      "email": "usuario10@example.com",
+      "nombre": "Elena Martínez"
+    }
+  ],
+  "aulas": [
+    {
+      "id": 1,
+      "nombre": "Laboratorio 1"
+    },
+    {
+      "id": 2,
+      "nombre": "Aula Magna"
+    },
+    {
+      "id": 3,
+      "nombre": "Sala de Profesores"
+    },
+    {
+      "id": 4,
+      "nombre": "Aula 101"
+    },
+    {
+      "id": 5,
+      "nombre": "Aula 102"
+    },
+    {
+      "id": 6,
+      "nombre": "Sala de Reuniones"
+    },
+    {
+      "id": 7,
+      "nombre": "Aula 201"
+    },
+    {
+      "id": 8,
+      "nombre": "Aula 202"
+    },
+    {
+      "id": 9,
+      "nombre": "Aula 301"
+    },
+    {
+      "id": 10,
+      "nombre": "Aula 302"
+    }
+  ],
+  "clases": [
+    {
+      "id": 1,
+      "nombre": "1.º DAW A"
+    },
+    {
+      "id": 2,
+      "nombre": "1.º DAW B"
+    },
+    {
+      "id": 3,
+      "nombre": "2.º DAW"
+    },
+    {
+      "id": 4,
+      "nombre": "2.º DAM"
+    }
+  ],
+  "alumnos": [
+    {
+      "id": 1,
+      "nombre": "Lucía Romero",
+      "claseId": 1
+    },
+    {
+      "id": 2,
+      "nombre": "Álvaro Medina",
+      "claseId": 1
+    },
+    {
+      "id": 3,
+      "nombre": "Carmen Ríos",
+      "claseId": 1
+    },
+    {
+      "id": 4,
+      "nombre": "Daniel Vega",
+      "claseId": 1
+    },
+    {
+      "id": 5,
+      "nombre": "Paula Navarro",
+      "claseId": 2
+    },
+    {
+      "id": 6,
+      "nombre": "Hugo Molina",
+      "claseId": 2
+    },
+    {
+      "id": 7,
+      "nombre": "Sara Ortega",
+      "claseId": 2
+    },
+    {
+      "id": 8,
+      "nombre": "Mario Serrano",
+      "claseId": 2
+    },
+    {
+      "id": 9,
+      "nombre": "Elena Ruiz",
+      "claseId": 3
+    },
+    {
+      "id": 10,
+      "nombre": "Adrián Torres",
+      "claseId": 3
+    },
+    {
+      "id": 11,
+      "nombre": "Nuria Castro",
+      "claseId": 3
+    },
+    {
+      "id": 12,
+      "nombre": "Irene León",
+      "claseId": 3
+    },
+    {
+      "id": 13,
+      "nombre": "Marcos Prieto",
+      "claseId": 4
+    },
+    {
+      "id": 14,
+      "nombre": "Laura Gil",
+      "claseId": 4
+    },
+    {
+      "id": 15,
+      "nombre": "Pablo Herrera",
+      "claseId": 4
+    },
+    {
+      "id": 16,
+      "nombre": "Alicia Moreno",
+      "claseId": 4
+    }
+  ]
+}

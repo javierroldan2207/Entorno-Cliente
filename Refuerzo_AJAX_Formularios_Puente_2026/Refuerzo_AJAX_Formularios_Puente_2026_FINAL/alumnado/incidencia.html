@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Formulario de incidencias</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="incidencia.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1 id="titulo-formulario">Registrar incidencia</h1>
+    </header>
+    <nav><a href="clases.html">Clases</a><a href="incidencia.html">Nueva incidencia</a><a href="listado.html">Listado de
+            incidencias</a></nav>
+    <main>
+        <form id="form-incidencia">
+            <div class="campo"><label for="fecha">Fecha del incidente</label><input id="fecha" name="fecha" type="date"
+                    min="2026-09-01" required><small class="error-campo" id="error-fecha" aria-live="polite"></small>
+            </div>
+            <div class="campo"><label for="email">Correo del reportante</label><input id="email" name="email"
+                    type="email" required><small class="error-campo" id="error-email" aria-live="polite"></small></div>
+            <div class="campo"><label for="reportante">Nombre del reportante</label><input id="reportante" type="text"
+                    readonly></div>
+            <div class="campo"><label for="telefono">Teléfono de contacto</label><input id="telefono" type="tel"
+                    required><small class="error-campo" id="error-telefono" aria-live="polite"></small></div>
+            <div class="campo"><label for="hora">Hora del incidente</label><select id="hora" required>
+                    <option value="">Selecciona una hora</option>
+                    <option value="1">1.ª</option>
+                    <option value="2">2.ª</option>
+                    <option value="3">3.ª</option>
+                    <option value="4">4.ª</option>
+                    <option value="5">5.ª</option>
+                    <option value="6">6.ª</option>
+                    <option value="R">Recreo</option>
+                </select><small class="error-campo" id="error-hora" aria-live="polite"></small></div>
+            <div class="campo"><label for="aula">Aula</label><select id="aula" required>
+                    <option value="">Selecciona un aula</option>
+                </select><small class="error-campo" id="error-aula" aria-live="polite"></small></div>
+            <div class="campo ancho-completo"><label for="descripcion">Descripción (mínimo 30
+                    caracteres)</label><textarea id="descripcion" rows="4" minlength="30" required></textarea><small
+                    class="error-campo" id="error-descripcion" aria-live="polite"></small></div>
+            <div class="campo" id="grupo-estado" hidden><label for="estado">Estado</label><select id="estado">
+                    <option value="Abierta">Abierta</option>
+                    <option value="En Proceso">En Proceso</option>
+                    <option value="Resuelta">Resuelta</option>
+                </select></div>
+            <div class="ancho-completo"><button id="btn-guardar" type="submit">Registrar incidencia</button></div>
+        </form>
+        <p id="mensaje" role="status"></p>
+    </main>
+</body>
+
+</html>
