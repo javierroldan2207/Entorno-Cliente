@@ -17,6 +17,13 @@ let seleccionInforme = [];
 async function cargarIncidencias() {
     // TODO: GET /incidencias, comprobar response.ok y convertir a JSON.
     // TODO: devolver SOLO Abierta y En Proceso usando filter().
+    let respIncidencias = await fetch(`${API}/incidencias`);
+    comprobarRespuesta(respIncidencias);
+
+    let incidencias = await respIncidencias.json();
+    return incidencias.filter(incidencia => incidencia.estado === "Abierta" || incidencia.estado === "En Proceso");
+
+    
 }
 
 /** Obtiene los datos de referencia para mostrar nombres. @returns {Promise<void>} */
